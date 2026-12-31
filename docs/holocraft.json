@@ -39657,6 +39657,20 @@
       "title": "\u3010Minecraft\u3011All I Want for New Year Is Iron\u3010hololive | moona\u3011",
       "duration": "P0D",
       "videoId": "YNTfLcecOpg"
+    },
+    {
+      "member": "ANYA",
+      "publishedAt": "2026-12-30T14:30:03+00:00",
+      "title": "\u3010Minecraft #\u30db\u30ed\u9244\u5343\u3011\u30c1\u30fc\u30e0\u58f1\uff011000 IRON CHALLENGE LET'S GO!\u3010hololive holoro | Anya\u3011",
+      "duration": "PT2H22M8S",
+      "videoId": "EdaqqFAuQBc"
+    },
+    {
+      "member": "OKAYU",
+      "publishedAt": "2026-12-30T16:15:40+00:00",
+      "title": "\u2605\u2605\u2605 2027\u306e\u904b\u8a66\u3057\u30cf\u30fc\u30c9\u30b3\u30a2\u30de\u30a4\u30af\u30e9!! \u2605\u2605\u2605",
+      "duration": "P0D",
+      "videoId": "sQ-tslGeRQA"
     }
   ],
   "craftClips": [
@@ -87265,6 +87279,14 @@
       "title": "Shishiro Botan Can't Stop Laughing At Rock Paper Scissor | minecraft  [Hololive/Sub]",
       "duration": "PT2M7S",
       "videoId": "J7LEFwk5Sm8"
+    },
+    {
+      "sourceStreams": [
+        "Ev_tHeH_uJM"
+      ],
+      "title": "Bully Shishiro Botan Rage-bait Fubuki's Team | Minecraft [Hololive/Sub]",
+      "duration": "PT2M12S",
+      "videoId": "9MqkIkWiLe4"
     }
   ]
 }
